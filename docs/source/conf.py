@@ -25,12 +25,14 @@ extensions = [
     "myst_parser",
     'sphinx_design',
     'sphinxcontrib.mermaid',
-    'sphinxcontrib.bibtex',
     
 ]
+##  关闭  'sphinxcontrib.bibtex',
+#    'sphinxcontrib.bibtex',
+#    'sphinxcontrib.mermaid'
 
 ##"myst_parser",
-bibtex_bibfiles = ['refs.bib']
+# bibtex_bibfiles = ['refs.bib']
 
 
 
@@ -128,8 +130,9 @@ myst_enable_extensions = [
 #]
 
 ## 确保 MyST 将 mermaid 代码块视为指令
-#myst_fence_as_directive = ["mermaid"]
+myst_fence_as_directive = ["mermaid"]
 
+## conf.py
 # html_static_path = ['_static']
 
 #def setup(app):

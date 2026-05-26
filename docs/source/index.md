@@ -31,8 +31,13 @@ Colating 人类通用语言，许可要求不会高于、或多于任何一种�
 ### 创极语的权利要求
 
 
-```{eval-rst}
-.. note::
+```{note}
+:class: dropdown
+
+This admonition has been collapsed,
+meaning you can add longer form content here,
+without it taking up too much space on the page.
+
 
 本项目在二十多年之前，甚至更早之前就萌芽了，历经之前版本的开发停滞，以及对未来 AI 社会所带来的人机概念创造时代的思考；在延滞的同时，也让 Colating语文创造智慧学思想更系统、更成熟了。
 
@@ -56,8 +61,20 @@ Colating 人类通用语言，许可要求不会高于、或多于任何一种�
    :caption: 思想草稿目录 @Copyright
 
    /idea-draft/
+   
+------
+   思想收集 </idea-collect/index>
+   
+   # 这里必须有行分隔：否则，显示错误
+   
+   版权与许可 </LICENSE>
+------
+
+   Tools 使用方法 </support/*>
+   
 注释结束 -->
 
+[LICENSE](LICENSE.md)
 
 ```{eval-rst}
 
@@ -95,8 +112,8 @@ Colating 人类通用语言，许可要求不会高于、或多于任何一种�
    :hidden:
    :caption: Clgo support
 
-   support
-   Tools 使用方法 </support/*>
+   support </support/index>
+
   
    
 .. toctree::
@@ -115,9 +132,6 @@ Colating 人类通用语言，许可要求不会高于、或多于任何一种�
    文档编写规则 </clgo-rule/clgo-doc-write-rule>
    
    思想收集 </idea-collect/index>
-   
-   
-   # 这里必须有行分隔：否则，显示错误
    
    版权与许可 </LICENSE>
    

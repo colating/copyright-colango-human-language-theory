@@ -35,6 +35,9 @@
    md/*
    sphinx/*
    linux/*
+   template/*
+   tech-open/*
+   tech-ONLY-FOR-ME/*
 ```
 
 

@@ -9,5 +9,6 @@
 
    key-idea-draft/*
    other-idea-draft/*
+   language-draft/*
 ```
 

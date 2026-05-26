@@ -2,4 +2,24 @@
     "[markdown]": {
         "editor.renderWhitespace": "trailing"
     }
+    
+
+    // 指定 act 可执行文件的路径，通常默认即可，若自定义安装需修改
+    "githubLocalActions.actPath": "/usr/local/bin/act",
+    
+    // 默认触发的事件类型，如 push, pull_request
+    "githubLocalActions.defaultEvent": "push",
+    
+    // 自动刷新工作流视图
+    "githubLocalActions.autoRefresh": true,
+    
+    // 日志级别: debug, info, warn, error
+    "githubLocalActions.logLevel": "info",
+    
+    // 容器引擎，默认为 docker
+    "githubLocalActions.containerEngine": "docker"
+
+
+    
+    
 }
