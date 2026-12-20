@@ -2,6 +2,11 @@
 
 https://mystmd.org/guide/glossaries-and-terms#term-glossary
 
+在 ablog场景，由于自带了索引功能。如果用户在使用相同的索引方法，会出现错误：
+WARNING: more than one target found for 'myst' cross-reference 博弈五元递减随机主庄制: could be :std:ref:`Abcde` or :std:term:`Abcde` [myst.xref_ambiguous]
+**解决:**
+需要使用索引别名。
+
 ````
 {index}`single: foo`
 
