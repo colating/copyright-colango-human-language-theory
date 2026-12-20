@@ -1,18 +1,17 @@
 # Colango concept general introduction 概念总论
 
+语言文字创造思想
 
+```{toctree}
+:glob:
+:maxdepth: 2
+:hidden:
+:caption: 思想草稿目录 @Copyright
 
-```{eval-rst}
-
-.. toctree::
-   :glob:
-   :maxdepth: 2
-   :caption: 概念总论
-
-   general-introduction-总论/*
-   language-logic-语言逻辑/*
+语言文字创造思想/*
+language-logic-语言逻辑/*
+general-introduction-总论/*
 ```
-
 
 
 

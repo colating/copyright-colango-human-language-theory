@@ -3,6 +3,8 @@
 (syntax/referencing)=
 # Cross-references
 
+`````
+
 MyST-Parser offers powerful cross-referencing features, to link to URLs, documents, headers, figures and more,
 that are **portable** across output formats and generate **warnings** when broken.
 
@@ -440,3 +442,5 @@ or the domains searched for all Markdown references can be restricted globally o
 ```python
 myst_ref_domains = ["std", "py"]
 ```
+
+`````

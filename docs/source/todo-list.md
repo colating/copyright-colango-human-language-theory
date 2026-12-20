@@ -7,6 +7,7 @@
 
 ## 中文目录、带空格文件名测试
 
+````
 ```{eval-rst}
 .. toctree::
    :glob:
@@ -15,12 +16,13 @@
 
    /tmp-test-md-write/*
 ```
+````
 
-/* [tmp-test](tmp-test) */
+% [tmp-test](tmp-test) 
 
-[xmd](xmd)
+% [xmd](xmd)
 
-[xrst](xrst)
+% [xrst](xrst)
 
 
 
@@ -54,28 +56,21 @@ graph TD
 
 # todo 模板代码
 
-```{eval-rst}
-
-.. mermaid::
-
-graph TD
-    A[span style]
-    B[正常节点]
-    
-    A --> B
-   
-    
-``` 
 
 
----
-
-
+````
 ```{eval-rst}
 .. todolist::
 ```
 
 
+```{todolist}
+```
+````
+
+
+
+````
 ## {eval-rst}
 
 ```{eval-rst}
@@ -84,9 +79,14 @@ graph TD
 
   In 测试 1111。
 ```
+````
 
+% # 纯 MyST directive 写法（等价）
+```{todo}
+:class: warning
 
-
+In 测试 1111。
+```
 
 
     

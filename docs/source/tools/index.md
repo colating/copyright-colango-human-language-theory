@@ -1,6 +1,6 @@
 # 相关工具
 
-### 在根目录下，在 index.md 文件中，目录书签链接的方法；与其他文件不同
+## 在根目录下，在 index.md 文件中，目录书签链接的方法；与其他文件不同
 
 ```
 用途说明 </tools/search>  
@@ -38,6 +38,7 @@
    template/*
    tech-open/*
    tech-ONLY-FOR-ME/*
+   others/*
 ```
 
 

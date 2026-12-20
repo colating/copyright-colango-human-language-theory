@@ -1,0 +1,25 @@
+[project]
+name = "copyright-colango-theory-docs-dev"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "1", email = "1@1.1" }
+]
+requires-python = ">=3.11.15"
+dependencies = [
+    "linkify-it-py>=2.2.0",
+    "myst-parser>=5.2.0",
+    "sphinx>=9.0.4",
+    "sphinx-autobuild>=2025.8.25",
+    "sphinx-design>=0.8.0",
+    "sphinx-rtd-theme>=3.1.0",
+    "sphinxcontrib-mermaid>=2.1.1",
+]
+
+[project.scripts]
+copyright-colango-theory-docs-dev = "copyright_colango_theory_docs_dev:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

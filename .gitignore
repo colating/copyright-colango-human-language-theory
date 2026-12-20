@@ -1,10 +1,29 @@
-## V2604
+## V2604-2
 
-#### ONLY-ME ####
+# _NOT-GIT_NOT-OPEN_NOT-BUILD
+
+#### ONLY-ME @ xstart/.gitignore####
+# *_NOT-GIT*
+# *_NOT-OPEN*
+# *_NOT-BUILD*
+*_NOT-GIT*
+*_NOT-OPEN*
+*_NOT-BUILD*
+#
+#### ONLY-ME @ xdev/.gitignore####
+*_NOT-GIT*
+
+#### ONLY-ME 需要部分删除 ####
 *DO-NOT-GIT*
 *ONLY-FOR-ME*
 *THIS-IS_GIT_DIR*
 *build
+
+*DO_NOT_GIT*
+*ONLY_FOR_ME*
+*THIS-IS-GIT-DIR*
+*THIS_IS-GIT-DIR*
+*BUILD
 
 ##===================
 # Created by https://www.toptal.com/developers/gitignore/api/python,jupyternotebooks

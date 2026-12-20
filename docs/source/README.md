@@ -1,3 +1,8 @@
+# README
+
+不会被任何 toctree 引用，Sphinx 也不会报
+"document isn't included in any toctree" 警告。
+
 # Colango 语言文字理论 & 语文智慧理论
 
 ## 本项目的意义

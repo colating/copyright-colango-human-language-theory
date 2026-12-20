@@ -73,9 +73,11 @@ treemap-beta
 ```
 
 $ pip show sphinxcontrib-mermaid
-Name: sphinxcontrib-mermaid
-Version: 2.0.1
-```{mermaid}  # 2.0.1 还不支持？
+% Name: sphinxcontrib-mermaid
+% Version: 2.0.1
+% # 2.0.1 还不支持？
+
+```{mermaid} 
 venn-beta
     title "Three overlapping sets"
     set A

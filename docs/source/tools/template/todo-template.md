@@ -7,6 +7,28 @@ For sphinx
 [引用和交叉引用](https://daobook.github.io/jupyter-book-zh/content/references.html)
 
 
+
+## 能注册成 Sphinx directive 的，一律用 ```{todo} + 换行写 :class:；
+- 只有自定义/未注册 directive 才留 eval-rst。
+
+````
+```{eval-rst}
+.. todo::
+   :class: warning
+
+  In 测试 1111。
+```
+
+# 纯 MyST directive 写法（等价）
+```{todo}
+:class: warning
+
+测试
+```
+
+````
+
+
 ######## ==============================
 
 a line % a comment
@@ -17,7 +39,7 @@ another line
 my term
 : Definition of the term
 
-{term}`my term`
+% {term}`my term`
 
 {.bg-primary}
 Here is a paragraph with a class to control its formatting.
@@ -78,20 +100,20 @@ Let's give readers a helpful hint!
 3. 在 .rst 文件中使用 .. todo:: 编写待办事项。
 4. 使用 .. todolist:: 在一个集中位置展示所有待办事项。
 
-##### 显示 TODO:‌
+#### 显示 TODO:‌
 
 ```bash
     sphinx-build -b html -D todo_include_todos=1 source build/html
 ```
 
-##### 隐藏 TODO:‌
+#### 隐藏 TODO:‌
 
 ```bash
     sphinx-build -b html -D todo_include_todos=0 source build/html
 ```
 ---
 
-## 示例
+#### 示例
 
 ```{eval-rst}
 .. todo::

@@ -25,6 +25,7 @@ extensions = [
     "myst_parser",
     'sphinx_design',
     'sphinxcontrib.mermaid',
+    "sphinx_togglebutton",
     
 ]
 ##  关闭  'sphinxcontrib.bibtex',
@@ -34,6 +35,7 @@ extensions = [
 ##"myst_parser",
 # bibtex_bibfiles = ['refs.bib']
 
+# "sphinx_togglebutton",   # 关键：提供折叠 JS/CSS
 
 
 # 指定支持的源文件后缀
@@ -47,6 +49,12 @@ source_suffix = {
     '.rst': 'restructuredtext',
 }
 
+########### 
+# ✅ 让 genindex / modindex / search 生效
+# conf.py
+html_use_index = True
+# html_use_modindex = True
+html_search_language = "zh"   # 中文搜索分词（可选）
 
 intersphinx_mapping = {
 #    'python': ('https://docs.python.org/3/', None),
@@ -87,6 +95,8 @@ html_show_sourcelink = False
 #    ...
     ## pydate
 ##    "use_download_button": False,
+
+#    "sidebar_hide": True,
 #}
 
 
@@ -95,9 +105,11 @@ html_title = "Colating Language"
 # -- Options for EPUB output
 epub_show_urls = 'footnote'
 
-####
+################## 待处理
 todo_include_todos = True
-todo_emit_warnings = True
+# 临时关闭 todo_emit_warnings = True
+
+todo_emit_warnings = False
 ## todo_link_only True: .. todolist:: 生成的列表仅包含链接，不包含文件路径和行号。
 
 myst_enable_extensions = [
@@ -137,4 +149,14 @@ myst_fence_as_directive = ["mermaid"]
 
 #def setup(app):
 #    app.add_js_file('mermaid-config.js')
+
+exclude_patterns = [
+    "_build",
+    "drafts/**",       # 草稿目录整体不扫
+    "templates/*",
+    "**/*_NOT-BUILD*",
+    "*_NOT-BUILD*",
+]
+
+
 
