@@ -2,15 +2,16 @@ version: "2"
 
 # ubuntu 22.04 最高只支持 sphinx 4.01 ？24.04 支持 sphinx 5.0+
 # 有些其他依赖。同样存在这种版本的限制。
+# 注意：不要修改 requirements: docs/requirements.txt 所在的目录。否则，会影响到 github的工作流。
 
 build:
-  os: "ubuntu-22.04"
+  os: "ubuntu-24.04"
   tools:
-    python: "3.10"
+    python: "3.12"
 
 python:
   install:
-    - requirements: docs/requirements.txt
+    - requirements: requirements.txt
 
 sphinx:
   configuration: docs/source/conf.py
